@@ -44,13 +44,8 @@ footer {
   line-height: 36px;
 }
 
-.navbar-brand span {
-  font-family: 'headache-normal', sans-serif;
-  font-size: 36px;
-  font-weight: 600;
-  color: #c5873c;
-  line-height: 45px;
-  padding-top: 4px;
+.navbar-brand {
+  width: 164px;
 }
 
 .navbar a {
@@ -67,7 +62,7 @@ footer {
 .hero-section {
   color: #fff;
   background-color: #191919;
-  background-image: url(./img/main-bg.jpg);
+  background-image: url(./img/hero.jpg);
   background-repeat: no-repeat;
   background-position: 50% 0;
   background-size: cover;
