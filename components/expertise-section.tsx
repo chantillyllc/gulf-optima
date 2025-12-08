@@ -97,7 +97,7 @@ const ExpertiseSection = () => {
                 </div>
 
                 {/* Content */}
-                <div className="p-6 lg:p-12 flex flex-col justify-center">
+                <div className="p-6 lg:p-12 lg:py-16 flex flex-col justify-center">
                   <div className="flex items-center gap-3 mb-6">
                     <div
                       className="w-12 h-12 rounded-lg bg-linear-to-br from-gold-10 to-gold-20 flex items-center justify-center shrink-0">

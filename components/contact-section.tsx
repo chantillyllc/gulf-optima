@@ -1,6 +1,5 @@
-
+import { MapPin, Mail, Clock } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
-import { MapPin, Phone, Mail, Clock } from "lucide-react"
 
 const ContactSection = () => {
   return (
@@ -14,7 +13,7 @@ const ContactSection = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
           <Card className="bg-white/5 border-white/10 backdrop-blur-sm hover:bg-white/10 transition-colors">
             <CardContent className="p-6">
               <div className="flex flex-col items-center text-center">
@@ -41,8 +40,8 @@ const ContactSection = () => {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">Email</h3>
                 <a
-                  href="mailto:infor@gulfoptima.com"
-                  className="text-white/80 hover:text-gold-10 transition-colors break-all"
+                  href="mailto:info@gulfoptima.com"
+                  className="text-white/80 hover:text-[#fde08d] transition-colors break-all"
                 >
                   info@gulfoptima.com
                 </a>

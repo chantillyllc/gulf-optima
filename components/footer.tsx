@@ -55,15 +55,15 @@ const Footer = () => {
             <h3 className="text-white font-semibold mb-4">Contact Us</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-white/60 text-sm">
-                <Mail className="h-4 w-4 mt-0.5 text-gold shrink-0" />
+                <Mail className="h-4 w-4 mt-0.5 text-gold-10 shrink-0" />
                 <span>info@gulfoptima.com</span>
               </li>
               <li className="flex items-start gap-2 text-white/60 text-sm">
-                <MapPin className="h-4 w-4 mt-0.5 text-gold shrink-0" />
+                <MapPin className="h-4 w-4 mt-0.5 text-gold-10 shrink-0" />
                 <span>Level 4, SBI Tower, Cybercity, Ebene, Republic of Mauritius</span>
               </li>
               <li className="flex items-start gap-2 text-white/60 text-sm">
-                <Clock className="h-4 w-4 mt-0.5 text-gold shrink-0" />
+                <Clock className="h-4 w-4 mt-0.5 text-gold-10 shrink-0" />
                 <span>Mon-Fri: 9:00 AM - 5:00 PM (GMT+4)</span>
               </li>
             </ul>
