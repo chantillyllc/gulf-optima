@@ -1,15 +1,21 @@
-# Gulf Optima — Corporate Website
+# Gulf Optima — Corporate Website (Next.js 15)
 
-A static website for **Gulf Optima Ltd**, built using modern front-end tools and deployed with **GitHub Pages** using **npm** and **gh-pages**.
+A static corporate website for **Gulf Optima Ltd**, built with **Next.js 15** and deployed on **GitHub Pages** using **npm** and **gh-pages**.
 
 ---
 
 ## 📌 Project Overview
 
-**Gulf Optima** is a Professional Management and Consulting company registered in Mauritius since 2006, licensed by the Mauritius Economic Department.  
-With over 50 years of combined global management experience, Gulf Optima provides corporate management, consulting, regulatory support, feasibility analysis, and business advisory services.
+**Gulf Optima Ltd** is a Professional Management and Consulting company established in Mauritius since 2006, licensed by the Mauritius Economic Department.
 
-This website gives an overview of Gulf Optima’s services, expertise, and contact details.
+With over **50 years of combined international management experience**, Gulf Optima provides:
+
+- Corporate management
+- Regulatory support
+- Market & feasibility analysis
+- Business advisory & consulting
+
+This website highlights Gulf Optima’s expertise, global operations, and contact details.
 
 ---
 
@@ -17,20 +23,19 @@ This website gives an overview of Gulf Optima’s services, expertise, and conta
 
 ### 🏠 Home
 
-General introduction to Gulf Optima and its global operations.
+General introduction to Gulf Optima.
 
 ### 📘 Who We Are
 
-Gulf Optima operates from the prestigious Cybercity, Ebene, supported by banking experts and strategic partners across multiple jurisdictions.
+Operating from Cybercity, Ebene, supported by banking experts and cross-jurisdiction partners.
 
 ### ⭐ Our Expertise
 
 #### 1️⃣ Company Formation & Corporate Secretarial Services
 
-- Company formation in 7+ countries
-- Freezone & Mainland establishment
+- Incorporation in 7+ countries
+- Freezone & mainland establishment
 - Corporate governance
-- Corporate administration
 - Company secretarial services
 
 #### 2️⃣ Regulatory & Compliance Services
@@ -38,15 +43,14 @@ Gulf Optima operates from the prestigious Cybercity, Ebene, supported by banking
 - Statutory reporting
 - Year-round compliance
 - Substance reviews
-- Compliance support
 - Governance framework
 
 #### 3️⃣ Management Consultancy
 
-- Market research & feasibility analysis
+- Market research & feasibility studies
 - Jurisdiction advisory
-- Deal advisory services
-- Business growth strategy
+- Deal advisory
+- Business growth strategies
 - Business introductions
 
 ---
@@ -65,59 +69,39 @@ info@gulfoptima.com
 
 ---
 
-# 🚀 Deploying with GitHub Pages (Using npm + gh-pages)
+# 🚀 Deployment (Next.js 15 → GitHub Pages)
 
-This project uses **gh-pages** to publish the final build to GitHub Pages.
+This project uses **Next.js static export** and **gh-pages** to deploy the site to GitHub Pages.
 
 ---
 
-## 1. Install Dependencies
+## 1️⃣ Install project dependencies
 
 ```bash
 npm install
 ```
 
-## 2. Install gh-pages
+## 2. Configure Next.js for Static Export
 
-```bash
-npm install gh-pages --save-dev
-```
+Create or update your next.config.js:
 
-## 3. Add Deployment Scripts
+```/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: "export",
+  images: {
+    unoptimized: true
+  },
+  basePath: "/<repository-name>",
+  assetPrefix: "/<repository-name>/"
+};
 
-Add this to your **package.json**:
+export default nextConfig;
 
-```json
-{
-  "homepage": "https://<your-github-username>.github.io/<repository-name>",
-  "scripts": {
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
-  }
-}
 ```
 
 ⚠️ Replace
 
 - `<your-github-username>` with your GitHub username
-- `<repository-name>` with the repo name
-- Change `dist` to `build` if your framework outputs a `build` folder
-
----
-
-# 📤 Deploy Your Website
-
-Run:
-
-```bash
-npm run deploy
-```
-
-After deployment, your site will be available at:
-
-```
-https://<your-github-username>.github.io/<repository-name>
-```
 
 ---
 
