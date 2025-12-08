@@ -3,8 +3,9 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import "@/styles/globals.css"
 
-const _geist = Geist({ subsets: ["latin"] })
-const _geistMono = Geist_Mono({ subsets: ["latin"] })
+const geistSans = Geist({
+  subsets: ["latin"],
+});
 
 export const metadata: Metadata = {
   title: "Gulf Optima Ltd - Professional Management & Consulting Services",
@@ -79,8 +80,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="overflow-x-hidden scroll-smooth" >
-      <body className={`font-sans antialiased`}>
+    <html lang="en" className="overflow-x-hidden scroll-smooth">
+      <body className={`${geistSans.className} antialiased`}>
         {children}
       </body>
     </html>

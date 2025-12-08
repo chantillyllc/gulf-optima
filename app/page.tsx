@@ -9,10 +9,12 @@ const Home = () => {
   return (
   <>
     <Navbar />
-    <HeroSection />
-    <ExpertiseSection />
-    <WhyPartnerSection />
-    <ContactSection />
+    <main className="flex-1">
+      <HeroSection />
+      <ExpertiseSection />
+      <WhyPartnerSection />
+      <ContactSection />
+    </main>
     <Footer />
   </>
   )
